@@ -1,0 +1,685 @@
+<!doctype html>
+<!-- DEMO: remove noindex when site goes live -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>OTW Mobile Auto Mechanics — On-The-Way Mobile Mechanic in Wesley Chapel, FL</title>
+<meta name="description" content="OTW Mobile Auto Mechanics is a true mobile mechanic serving Wesley Chapel, Zephyrhills and New Tampa, FL. The parts ride on the truck, so most repairs happen in one driveway visit — brakes, batteries, diagnostics and work-truck rescues. 4.7 stars from 113 reviews. Text us what's wrong.">
+
+<!-- Open Graph / social preview -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="OTW Mobile Auto Mechanics — Mobile Mechanic, Wesley Chapel FL">
+<meta property="og:description" content="OTW means On The Way — the truck that carries the fix. Brakes, batteries, diagnostics and dead-car mornings sorted right in your driveway across Wesley Chapel, Zephyrhills and New Tampa. 4.7 stars, 113 reviews. Text us what's wrong.">
+<meta property="og:url" content="https://wilsonramstead.github.io/otw-mobile-mechanics/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1745513945238-8f058b67f265?auto=format&fit=crop&w=1200&h=630&q=72">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="OTW Mobile Auto Mechanics — On-The-Way Mobile Mechanic, Wesley Chapel FL">
+<meta name="twitter:description" content="The parts are already on the truck. Brakes, batteries, diagnostics and driveway repairs across Wesley Chapel, Zephyrhills & New Tampa. 4.7 stars from 113 reviews.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1745513945238-8f058b67f265?auto=format&fit=crop&w=1200&h=630&q=72">
+
+<meta name="theme-color" content="#241c17">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tomorrow:wght@400;500;600;700&family=Almarai:wght@300;400;700;800&display=swap" rel="stylesheet">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23241c17'/%3E%3Cpath d='M14 60h50l10-13 12 3v10' fill='none' stroke='%238c2b26' stroke-width='8' stroke-linejoin='round' stroke-linecap='round'/%3E%3Ccircle cx='34' cy='68' r='8' fill='none' stroke='%23e79a2b' stroke-width='7'/%3E%3Ccircle cx='72' cy='68' r='8' fill='none' stroke='%23e79a2b' stroke-width='7'/%3E%3C/svg%3E">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "OTW Mobile Auto Mechanics",
+  "description": "On-The-Way mobile auto mechanic serving Wesley Chapel, Zephyrhills, New Tampa and the surrounding Pasco County area in Florida. The parts ride on the truck, so brakes, batteries, alternators, mobile diagnostics, driveway repairs and work-truck rescues are handled right where your vehicle sits.",
+  "image": "https://images.unsplash.com/photo-1745513945238-8f058b67f265?auto=format&fit=crop&w=1200&q=72",
+  "url": "https://wilsonramstead.github.io/otw-mobile-mechanics/",
+  "telephone": "+18136070113",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Wesley Chapel",
+    "addressRegion": "FL",
+    "postalCode": "33544",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    { "@type": "City", "name": "Wesley Chapel" },
+    { "@type": "City", "name": "Zephyrhills" },
+    { "@type": "City", "name": "New Tampa" }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.7",
+    "reviewCount": "113"
+  }
+}
+</script>
+
+<style>
+  *,*::before,*::after{box-sizing:border-box}
+  html,body{overflow-x:clip}
+  :root{
+    --paper:#f6efe3;
+    --paper-2:#efe5d5;
+    --card:#fbf7f0;
+    --ink:#241c17;
+    --ink-2:#2f251d;
+    --ink-3:#3a2e23;
+    --brand:#8c2b26;
+    --brand-d:#6f201c;
+    --brand-l:#a8443b;
+    --amber:#e79a2b;
+    --amber-d:#c67f17;
+    --amber-soft:#f4c672;
+    --muted:#6e6155;
+    --muted-d:#8a7b6c;
+    --line:#e2d5c0;
+    --line-2:#d6c6ae;
+    --line-dk:#43362a;
+    --cream:#f6efe3;
+  }
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Almarai",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+    font-weight:400;
+    line-height:1.7;
+    font-size:17px;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+    overflow-wrap:break-word;
+  }
+  h1,h2,h3,h4,.display{
+    font-family:"Tomorrow",system-ui,sans-serif;
+    font-weight:600;
+    line-height:1.02;
+    color:var(--ink);
+    margin:0;
+    overflow-wrap:break-word;
+  }
+  p{margin:0 0 1rem}
+  a{color:var(--brand);text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{width:100%;max-width:1160px;margin-inline:auto;padding-left:clamp(18px,5vw,44px);padding-right:clamp(18px,5vw,44px)}
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  /* dashed road divider */
+  .road{height:0;border-top:3px dashed var(--line-2);opacity:.9}
+
+  /* ---------- header ---------- */
+  header.site{position:sticky;top:0;z-index:60;background:rgba(246,239,227,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;gap:14px;padding-top:12px;padding-bottom:12px;min-width:0}
+  .brand{display:flex;align-items:center;gap:12px;min-width:0;margin-right:auto}
+  .brand .mark{flex:0 0 auto;width:44px;height:44px;border-radius:12px;background:var(--ink);display:grid;place-items:center}
+  .brand .mark svg{width:28px;height:28px;display:block}
+  .brand .bn{min-width:0}
+  .brand .bn b{font-family:"Tomorrow",sans-serif;font-weight:700;font-size:1.32rem;line-height:1;color:var(--ink);letter-spacing:.01em;display:block;white-space:nowrap}
+  .brand .bn b i{font-style:normal;color:var(--brand)}
+  .brand .bn span{display:block;font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--amber-d);font-weight:700;margin-top:3px}
+  nav.links{display:flex;gap:26px;align-items:center;margin-right:8px}
+  nav.links a{color:var(--ink-3);font-family:"Tomorrow",sans-serif;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;font-weight:500}
+  nav.links a:hover{color:var(--brand)}
+  .hbtns{display:flex;gap:9px;flex:0 0 auto}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-family:"Tomorrow",sans-serif;text-transform:uppercase;letter-spacing:.05em;font-weight:600;font-size:.92rem;line-height:1;border-radius:11px;padding:12px 18px;border:1.5px solid transparent;cursor:pointer;white-space:nowrap;transition:transform .15s ease,background .2s ease,box-shadow .2s ease,border-color .2s ease}
+  .btn svg{width:17px;height:17px;flex:0 0 auto}
+  .btn:hover{transform:translateY(-1px)}
+  .btn-brand{background:var(--brand);color:#fff;box-shadow:0 8px 20px -10px rgba(140,43,38,.75)}
+  .btn-brand:hover{background:var(--brand-d)}
+  .btn-amber{background:var(--amber);color:var(--ink);box-shadow:0 8px 20px -10px rgba(231,154,43,.85)}
+  .btn-amber:hover{background:var(--amber-soft)}
+  .btn-ghost{background:transparent;color:var(--ink);border-color:var(--line-2)}
+  .btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+  .btn-ghost-lite{background:transparent;color:var(--cream);border-color:rgba(246,239,227,.35)}
+  .btn-ghost-lite:hover{border-color:var(--amber);color:var(--amber-soft)}
+  .btn-lg{font-size:1.02rem;padding:15px 26px}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;overflow:hidden;background:var(--ink)}
+  .hero .bg{position:absolute;inset:0;z-index:0}
+  .hero .bg img{width:100%;height:100%;object-fit:cover;object-position:64% center;filter:saturate(.92) contrast(1.02)}
+  .hero .scrim{position:absolute;inset:0;z-index:1;background:linear-gradient(102deg,rgba(30,22,17,.96) 0%,rgba(30,22,17,.9) 40%,rgba(30,22,17,.6) 70%,rgba(30,22,17,.35) 100%)}
+  .hero .glow{position:absolute;z-index:1;left:-8%;top:-25%;width:55%;height:120%;background:radial-gradient(circle,rgba(231,154,43,.16),transparent 62%);pointer-events:none}
+  .hero .wrap{position:relative;z-index:2;padding-top:clamp(56px,10vw,104px);padding-bottom:clamp(54px,9vw,96px)}
+  .hero-inner{max-width:680px;min-width:0}
+  .kicker{display:inline-flex;align-items:center;gap:11px;font-family:"Tomorrow",sans-serif;text-transform:uppercase;letter-spacing:.14em;font-weight:600;font-size:.92rem;color:var(--amber);margin-bottom:22px}
+  .kicker::before{content:"";width:30px;height:3px;background:var(--amber);border-radius:2px}
+  .hero h1{font-size:clamp(2.7rem,8vw,5rem);font-weight:700;color:var(--cream);letter-spacing:.005em;line-height:.98}
+  .hero h1 .hl{color:var(--amber)}
+  .hero .sub{font-family:"Almarai";font-size:clamp(1.05rem,2.3vw,1.24rem);color:#e6d8c4;margin-top:22px;max-width:40em;line-height:1.65}
+  .hero .cta{display:flex;flex-wrap:wrap;gap:13px;margin-top:30px}
+  .rating-row{display:flex;align-items:center;gap:13px;flex-wrap:wrap;margin-top:28px;color:#cdbfac}
+  .stars{color:var(--amber);letter-spacing:2px;font-size:1.15rem}
+  .rating-row b{color:var(--cream);font-weight:700}
+  .rating-row .sep{width:5px;height:5px;border-radius:50%;background:rgba(246,239,227,.32)}
+
+  /* ---------- strip ---------- */
+  .strip{background:var(--brand);color:#fff}
+  .strip .row{display:flex;gap:34px;align-items:center;padding-top:14px;padding-bottom:14px;flex-wrap:wrap;justify-content:center}
+  .strip .item{display:inline-flex;align-items:center;gap:10px;font-family:"Tomorrow",sans-serif;text-transform:uppercase;letter-spacing:.04em;font-weight:600;font-size:.98rem;line-height:1;min-width:0}
+  .strip .item svg{width:19px;height:19px;flex:0 0 auto;color:var(--amber-soft)}
+  .strip .dot{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.4)}
+
+  /* ---------- sections ---------- */
+  section{position:relative}
+  .sec{padding-top:clamp(58px,8vw,100px);padding-bottom:clamp(58px,8vw,100px)}
+  .sec-head{max-width:730px;margin-bottom:44px;min-width:0}
+  .eyebrow{font-family:"Tomorrow",sans-serif;text-transform:uppercase;letter-spacing:.18em;font-weight:600;font-size:.86rem;color:var(--brand);margin-bottom:13px}
+  h2{font-size:clamp(2.1rem,5.4vw,3.4rem);font-weight:700;letter-spacing:.005em}
+  h2 .hl{color:var(--brand)}
+  .lead{color:var(--muted);font-size:1.08rem;margin-top:15px}
+
+  /* how it works */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .step{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding-top:30px;padding-bottom:28px;padding-left:26px;padding-right:26px;min-width:0}
+  .step .num{font-family:"Tomorrow",sans-serif;font-weight:700;font-size:2.4rem;line-height:1;color:transparent;-webkit-text-stroke:1.6px var(--brand-l);letter-spacing:.02em}
+  .step .ico{position:absolute;top:28px;right:24px;width:30px;height:30px;color:var(--amber-d)}
+  .step h3{font-size:1.42rem;margin-top:12px;margin-bottom:8px;font-weight:600}
+  .step p{margin:0;color:var(--muted);font-size:1rem}
+  .step.hot{border-color:var(--amber);background:linear-gradient(180deg,rgba(231,154,43,.1),var(--card) 62%)}
+
+  /* services */
+  .svc-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;min-width:0;display:flex;flex-direction:column;transition:border-color .25s ease,transform .25s ease,box-shadow .25s ease}
+  .card:hover{border-color:var(--brand-l);transform:translateY(-3px);box-shadow:0 18px 34px -22px rgba(64,44,26,.5)}
+  .card .ph{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--paper-2)}
+  .card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+  .card:hover .ph img{transform:scale(1.05)}
+  .card .body{padding-top:22px;padding-bottom:24px;padding-left:24px;padding-right:24px;flex:1;min-width:0}
+  .card h3{font-size:1.4rem;font-weight:600;margin-bottom:8px}
+  .card p{margin:0;font-size:1rem;color:var(--muted)}
+  .card.big{grid-column:span 6}
+  .card.sm{grid-column:span 3}
+  .card.txt{grid-column:span 6;background:var(--ink);border-color:var(--ink);padding-top:32px;padding-bottom:32px;padding-left:30px;padding-right:30px;justify-content:center}
+  .card.txt h3{color:var(--cream)}
+  .card.txt p{color:#d7c8b4}
+  .card.txt .ico{width:34px;height:34px;color:var(--amber);margin-bottom:16px}
+  .chips{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+  .chips li{font-size:.82rem;letter-spacing:.02em;color:#e6d8c4;background:rgba(246,239,227,.08);border:1px solid rgba(246,239,227,.18);border-radius:20px;padding:5px 13px}
+
+  /* why / company framing */
+  .why{background:var(--paper-2)}
+  .why-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:46px;align-items:center}
+  .vlist{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:2px}
+  .vlist li{display:flex;gap:16px;padding-top:19px;padding-bottom:19px;border-top:1px solid var(--line-2);min-width:0}
+  .vlist li:last-child{border-bottom:1px solid var(--line-2)}
+  .vlist .vico{flex:0 0 auto;width:44px;height:44px;border-radius:12px;background:rgba(140,43,38,.1);border:1px solid rgba(140,43,38,.28);display:grid;place-items:center;color:var(--brand)}
+  .vlist .vico svg{width:22px;height:22px}
+  .vlist h3{font-size:1.24rem;font-weight:600;margin-bottom:2px}
+  .vlist p{margin:0;font-size:.99rem;color:var(--muted)}
+  .why-media{position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--line-2);aspect-ratio:4/5;min-width:0}
+  .why-media img{width:100%;height:100%;object-fit:cover}
+  .why-media .tag{position:absolute;left:18px;bottom:18px;right:18px;background:rgba(36,28,23,.82);backdrop-filter:blur(6px);border:1px solid rgba(246,239,227,.14);border-radius:14px;padding-top:15px;padding-bottom:15px;padding-left:17px;padding-right:17px}
+  .why-media .tag b{font-family:"Tomorrow",sans-serif;color:var(--amber);font-size:1.4rem;font-weight:700;display:block;line-height:1}
+  .why-media .tag span{font-size:.9rem;color:#e6d8c4}
+
+  /* reviews */
+  .rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .rev{background:var(--card);border:1px solid var(--line);border-radius:18px;padding-top:28px;padding-bottom:26px;padding-left:26px;padding-right:26px;min-width:0;display:flex;flex-direction:column}
+  .rev .qs{color:var(--amber);letter-spacing:2px;font-size:1.05rem;margin-bottom:13px}
+  .rev p{color:var(--ink-3);font-size:1.01rem;flex:1;line-height:1.62}
+  .rev .who{display:flex;align-items:center;gap:12px;margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+  .rev .av{flex:0 0 auto;width:44px;height:44px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-family:"Tomorrow",sans-serif;font-weight:700;font-size:1.3rem}
+  .rev .who b{color:var(--ink);font-weight:700;display:block;line-height:1.2;font-family:"Tomorrow",sans-serif}
+  .rev .who span{font-size:.82rem;color:var(--muted)}
+  .rev .g{margin-left:auto;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-d);text-align:right;font-family:"Tomorrow",sans-serif}
+
+  /* service area */
+  .area{background:var(--ink);color:#e6d8c4}
+  .area .eyebrow{color:var(--amber)}
+  .area h2{color:var(--cream)}
+  .area h2 .hl{color:var(--amber)}
+  .area .lead{color:#cdbfac}
+  .area-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+  .towns{list-style:none;margin:22px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:9px}
+  .towns li{font-family:"Tomorrow",sans-serif;text-transform:uppercase;letter-spacing:.04em;font-size:.92rem;font-weight:500;color:#e6d8c4;background:var(--ink-2);border:1px solid var(--line-dk);border-radius:9px;padding:8px 15px}
+  .towns li.core{color:var(--ink);background:var(--amber);border-color:var(--amber)}
+  .area-card{background:var(--ink-2);border:1px solid var(--line-dk);border-radius:20px;padding-top:34px;padding-bottom:34px;padding-left:32px;padding-right:32px;min-width:0}
+  .area-card .eyebrow{color:var(--amber);margin-bottom:9px}
+  .area-card h3{color:var(--cream);font-size:1.7rem}
+  .area-card p{color:#cdbfac;margin-top:10px}
+
+  /* CTA band */
+  .cta-band{position:relative;overflow:hidden;background:var(--brand)}
+  .cta-band .bg{position:absolute;inset:0;z-index:0;opacity:.2}
+  .cta-band .bg img{width:100%;height:100%;object-fit:cover}
+  .cta-band .scrim{position:absolute;inset:0;z-index:1;background:linear-gradient(120deg,rgba(111,32,28,.96),rgba(111,32,28,.68))}
+  .cta-band .wrap{position:relative;z-index:2;padding-top:clamp(52px,7vw,84px);padding-bottom:clamp(52px,7vw,84px);text-align:center}
+  .cta-band h2{color:#fff}
+  .cta-band h2 .hl{color:var(--amber-soft)}
+  .cta-band p{color:#f3e0d4;max-width:37em;margin-left:auto;margin-right:auto;margin-top:15px}
+  .cta-band .cta{display:flex;flex-wrap:wrap;gap:13px;justify-content:center;margin-top:28px}
+  .cta-band .phone{font-family:"Tomorrow",sans-serif;font-size:clamp(1.8rem,5vw,2.3rem);color:#fff;font-weight:700;margin-top:22px;display:inline-block;letter-spacing:.02em}
+  .cta-band .phone:hover{color:var(--amber-soft)}
+
+  /* footer */
+  footer.site{background:var(--ink);border-top:1px solid var(--line-dk);color:#cdbfac}
+  .foot{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:36px;padding-top:56px;padding-bottom:40px}
+  .foot .brand{margin-right:0}
+  .foot .brand .bn b{color:var(--cream);white-space:normal}
+  .foot .brand .mark{background:var(--ink-2);border:1px solid var(--line-dk)}
+  .foot p{color:var(--muted-d);font-size:.96rem;margin-top:16px;max-width:32em}
+  .foot h4{font-family:"Tomorrow",sans-serif;text-transform:uppercase;letter-spacing:.1em;color:var(--cream);font-size:1.05rem;font-weight:600;margin:0 0 14px}
+  .foot a.fl,.foot .fl{display:block;color:#cdbfac;margin-bottom:9px;font-size:.97rem}
+  .foot a.fl:hover{color:var(--amber)}
+  .foot .big-call{font-family:"Tomorrow",sans-serif;font-size:1.55rem;color:var(--amber);font-weight:700;line-height:1}
+  .foot-bottom{border-top:1px solid var(--line-dk);padding-top:22px;padding-bottom:34px;display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between;align-items:center}
+  .foot-bottom .credit{font-size:.85rem;color:var(--muted-d)}
+  .foot-bottom a{color:#cdbfac}
+  .foot-bottom a:hover{color:var(--amber)}
+  .disclaimer{font-size:.78rem;color:#7a6a5a;max-width:62em;margin-top:6px;padding-bottom:26px}
+
+  /* ---------- responsive ---------- */
+  @media(max-width:940px){
+    .why-grid,.area-grid{grid-template-columns:1fr;gap:32px}
+    .why-media{max-width:440px;aspect-ratio:16/12}
+    .foot{grid-template-columns:1fr 1fr}
+  }
+  @media(max-width:820px){
+    nav.links{display:none}
+    .steps{grid-template-columns:1fr}
+    .card.big,.card.sm,.card.txt{grid-column:span 12}
+    .rev-grid{grid-template-columns:1fr}
+  }
+  @media(max-width:560px){
+    body{font-size:16px}
+    .brand .bn b{white-space:normal;font-size:1.02rem;line-height:1.16;max-width:11em}
+    .brand .bn span{letter-spacing:.15em;font-size:.56rem}
+    .brand .mark{width:40px;height:40px}
+    .hbtns .btn{padding:11px 14px;font-size:.85rem}
+    .btn-lg{font-size:.96rem;padding:14px 20px}
+    .hero .cta .btn{flex:1 1 auto}
+    .foot{grid-template-columns:1fr}
+    .strip .item{font-size:.86rem}
+  }
+  @media(max-width:390px){
+    .hbtns .btn span.lbl{display:none}
+    .hbtns .btn{padding:11px 13px}
+  }
+  @media(prefers-reduced-motion:reduce){
+    .reveal{transition:none}
+    .card:hover{transform:none}
+    .card:hover .ph img{transform:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="OTW Mobile Auto Mechanics home">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 100 100"><path d="M14 60h50l10-13 12 3v10" fill="none" stroke="#8c2b26" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/><circle cx="34" cy="68" r="8" fill="none" stroke="#e79a2b" stroke-width="7"/><circle cx="72" cy="68" r="8" fill="none" stroke="#e79a2b" stroke-width="7"/></svg>
+      </span>
+      <span class="bn">
+        <b><i>OTW</i> Mobile Auto Mechanics</b>
+        <span>On The Way &middot; Wesley Chapel</span>
+      </span>
+    </a>
+    <nav class="links" aria-label="Primary">
+      <a href="#how">How It Works</a>
+      <a href="#services">Services</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#area">Service Area</a>
+    </nav>
+    <div class="hbtns">
+      <a class="btn btn-amber" href="sms:+18136070113">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        <span class="lbl">Text</span>
+      </a>
+      <a class="btn btn-brand" href="tel:+18136070113">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span class="lbl">Call</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="bg"><img src="https://images.unsplash.com/photo-1745513945238-8f058b67f265?auto=format&fit=crop&w=1700&q=72" alt="A mobile mechanic leaning under the raised hood of a car parked at the roadside" fetchpriority="high"></div>
+    <div class="scrim"></div>
+    <div class="glow"></div>
+    <div class="wrap">
+      <div class="hero-inner">
+        <span class="kicker">OTW &mdash; On The Way</span>
+        <h1>The fix is already <span class="hl">on the truck.</span></h1>
+        <p class="sub">OTW Mobile Auto Mechanics is a true mobile mechanic for Wesley Chapel, Zephyrhills and New Tampa. The parts ride on the work truck &mdash; so brakes, batteries and dead-car mornings usually get sorted in a single driveway visit. No tow. No waiting room. Just text us what&rsquo;s wrong.</p>
+        <div class="cta">
+          <a class="btn btn-amber btn-lg" href="sms:+18136070113">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            Text us what&rsquo;s wrong
+          </a>
+          <a class="btn btn-ghost-lite btn-lg" href="tel:+18136070113">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            (813) 607-0113
+          </a>
+        </div>
+        <div class="rating-row">
+          <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <b>4.7 rating</b>
+          <span class="sep" aria-hidden="true"></span>
+          <span>113 Google reviews</span>
+          <span class="sep" aria-hidden="true"></span>
+          <span>Wesley Chapel, FL</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STRIP -->
+  <div class="strip" aria-label="Highlights">
+    <div class="wrap row">
+      <span class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 16V6a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v10h12"/><path d="M14 9h4l3 3v4h-3"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>The truck comes to you</span>
+      <span class="dot" aria-hidden="true"></span>
+      <span class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.5 8.5 8 10 4.5-1.5 8-5 8-10V6z"/><path d="m9 12 2 2 4-4"/></svg>Parts already on board</span>
+      <span class="dot" aria-hidden="true"></span>
+      <span class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>No upsell, straight answers</span>
+      <span class="dot" aria-hidden="true"></span>
+      <span class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3 6.5 7 .6-5.3 4.6 1.6 6.9L12 17.8 5.7 20.6l1.6-6.9L2 9.1l7-.6z"/></svg>4.7&#9733; &middot; 113 reviews</span>
+    </div>
+  </div>
+
+  <!-- HOW IT WORKS -->
+  <section class="sec" id="how">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">How it works</div>
+        <h2>Text it. We roll out. <span class="hl">It&rsquo;s handled.</span></h2>
+        <p class="lead">No drop-off, no loaner, no burning a day off. The whole thing starts with a text &mdash; and most of the time it ends the same day the truck pulls up.</p>
+      </div>
+      <div class="steps">
+        <div class="step hot reveal">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          <div class="num">01</div>
+          <h3>Text what&rsquo;s wrong</h3>
+          <p>Describe it &mdash; a grinding noise, a car that won&rsquo;t crank this morning, a warning light, or just &ldquo;my brakes feel off.&rdquo; A photo or a short video helps us bring the right parts.</p>
+        </div>
+        <div class="step reveal">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 16V6a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v10h12"/><path d="M14 9h4l3 3v4h-3"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>
+          <div class="num">02</div>
+          <h3>The truck rolls to you</h3>
+          <p>We drive to your home or workplace anywhere around Wesley Chapel, diagnose it right in the driveway, and tell you plainly what it needs before anything gets touched.</p>
+        </div>
+        <div class="step reveal">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m14.7 6.3 3 3M3 21l3.5-.7 11-11a2.1 2.1 0 0 0-3-3l-11 11z"/></svg>
+          <div class="num">03</div>
+          <h3>Fixed where it sits</h3>
+          <p>Because the common parts are already on board, most repairs get done on the spot. You see the worn parts come off, you get a fair price, and you never leave home.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap"><div class="road" aria-hidden="true"></div></div>
+
+  <!-- SERVICES -->
+  <section class="sec" id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">What we do</div>
+        <h2>Real repairs, <span class="hl">in your driveway.</span></h2>
+        <p class="lead">From a quick diagnostic to brakes, batteries and alternators, most of what a neighborhood shop handles can be done right where you park. If a job genuinely needs a lift, we&rsquo;ll tell you straight.</p>
+      </div>
+      <div class="svc-grid">
+        <article class="card big reveal">
+          <div class="ph"><img src="https://images.unsplash.com/photo-1706899963791-519e86a93c1d?auto=format&fit=crop&w=1000&q=72" alt="A diagnostic test probe clipped into a vehicle engine bay at the front of the car" loading="lazy"></div>
+          <div class="body">
+            <h3>Mobile diagnostics</h3>
+            <p>Warning light on? A no-start in the morning, or a noise you can&rsquo;t place? We come out, find the actual cause, and explain it in plain English &mdash; no mystery, no guessing games.</p>
+          </div>
+        </article>
+        <article class="card big reveal">
+          <div class="ph"><img src="https://images.unsplash.com/photo-1760317890314-e964ffd7e6a6?auto=format&fit=crop&w=1000&q=72" alt="A brake caliper and drilled rotor exposed with the wheel removed during a driveway brake job" loading="lazy"></div>
+          <div class="body">
+            <h3>Brakes &amp; rotors</h3>
+            <p>Pads, rotors, calipers and that squeal you&rsquo;ve been ignoring &mdash; handled in your driveway. We show you the worn parts we pull off so you know exactly what you paid for.</p>
+          </div>
+        </article>
+
+        <article class="card sm reveal">
+          <div class="ph"><img src="https://images.unsplash.com/photo-1597766370173-a14200ec0b42?auto=format&fit=crop&w=760&q=72" alt="Red and black jumper cables with copper clamps ready for a battery jump" loading="lazy"></div>
+          <div class="body">
+            <h3>Batteries &amp; alternators</h3>
+            <p>Dead this morning? Dim lights, a slow crank, or a battery that keeps dying? We test the charging system and swap batteries and alternators on the spot.</p>
+          </div>
+        </article>
+        <article class="card sm reveal">
+          <div class="ph"><img src="https://images.unsplash.com/photo-1644183230182-85bcf9b0ec5f?auto=format&fit=crop&w=760&q=72" alt="A mechanic's hands working on components inside an open engine bay" loading="lazy"></div>
+          <div class="body">
+            <h3>Driveway repairs</h3>
+            <p>Belts, hoses, sensors, starters and general fixes &mdash; done at your home or workplace instead of parked at a shop for two days.</p>
+          </div>
+        </article>
+        <article class="card txt reveal">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          <h3>Not sure what&rsquo;s wrong?</h3>
+          <p>That&rsquo;s exactly what the text line is for. Tell us the symptom and we&rsquo;ll let you know if it&rsquo;s a driveway fix &mdash; no obligation, no runaround.</p>
+          <ul class="chips">
+            <li>Grinding / squealing</li>
+            <li>Won&rsquo;t start</li>
+            <li>Check-engine light</li>
+            <li>Overheating</li>
+          </ul>
+        </article>
+      </div>
+      <div class="svc-grid" style="margin-top:18px">
+        <article class="card sm reveal">
+          <div class="body">
+            <h3>Work-truck rescues</h3>
+            <p>A broken-down work truck costs you the day. We come to where it died and get you rolling again.</p>
+          </div>
+        </article>
+        <article class="card sm reveal">
+          <div class="body">
+            <h3>Fluids &amp; oil</h3>
+            <p>Oil, coolant and other fluid services handled at your place &mdash; no waiting-room coffee required.</p>
+          </div>
+        </article>
+        <article class="card sm reveal">
+          <div class="body">
+            <h3>Pre-purchase checks</h3>
+            <p>Buying used? We&rsquo;ll meet you and the seller and look it over before you hand anyone a dime.</p>
+          </div>
+        </article>
+        <article class="card sm reveal">
+          <div class="body">
+            <h3>Second opinions</h3>
+            <p>Got a scary quote from a shop? Have us take an honest look before you say yes to it.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY (company framing) -->
+  <section class="sec why" id="why">
+    <div class="wrap why-grid">
+      <div class="reveal" style="min-width:0">
+        <div class="eyebrow">Why neighbors keep the number</div>
+        <h2>The service a shop <span class="hl">can&rsquo;t match.</span></h2>
+        <p class="lead">OTW earned a 4.7 rating the hard way &mdash; by showing up with the right parts, showing you the work, and charging fair. Here&rsquo;s what that looks like in a driveway.</p>
+        <ul class="vlist">
+          <li>
+            <span class="vico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 16V6a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v10h12"/><path d="M14 9h4l3 3v4h-3"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></span>
+            <div><h3>The parts ride along</h3><p>Common brake, battery and charging parts are already stocked on the work truck &mdash; so &ldquo;we&rsquo;ll have to order that&rdquo; turns into &ldquo;done today&rdquo; far more often than at a shop.</p></div>
+          </li>
+          <li>
+            <span class="vico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2-5 4 10 2-5h6"/></svg></span>
+            <div><h3>Dead-car mornings, sorted</h3><p>The car that won&rsquo;t start when you need to be somewhere is our bread and butter. We diagnose it right in your driveway instead of waiting on a tow.</p></div>
+          </li>
+          <li>
+            <span class="vico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></span>
+            <div><h3>We show you everything</h3><p>You see the problem and the parts that come off &mdash; no hand-waving, no vague &ldquo;you needed a bunch of stuff.&rdquo; Just what the job actually was.</p></div>
+          </li>
+          <li>
+            <span class="vico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1v22"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span>
+            <div><h3>Fair price, no upsell</h3><p>We fix what&rsquo;s wrong and tell you what can wait. No padded lists, no pressure &mdash; just an honest charge for work that&rsquo;s done.</p></div>
+          </li>
+        </ul>
+        <div class="cta" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:28px">
+          <a class="btn btn-amber btn-lg" href="sms:+18136070113">Text us what&rsquo;s wrong</a>
+          <a class="btn btn-ghost btn-lg" href="tel:+18136070113">Call (813) 607-0113</a>
+        </div>
+      </div>
+      <div class="why-media reveal">
+        <img src="https://images.unsplash.com/photo-1575397206509-3a7e27e09a0e?auto=format&fit=crop&w=800&q=72" alt="A pickup truck parked in a residential driveway in front of a home" loading="lazy">
+        <div class="tag">
+          <b>4.7 &#9733;&#9733;&#9733;&#9733;&#9733;</b>
+          <span>113 verified Google reviews from Wesley Chapel drivers</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="sec" id="reviews">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">Straight from Google</div>
+        <h2>113 reviews. <span class="hl">4.7 stars.</span></h2>
+        <p class="lead">The kind of jobs people remember &mdash; the morning nothing else was open, and the truck that already had the part.</p>
+      </div>
+      <div class="rev-grid">
+        <article class="rev reveal">
+          <div class="qs" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>&ldquo;Needed a brake grommet and had a dead battery on top of it &mdash; no garage in Zephyrhills had the time. Ezechiel showed up with the parts right on the truck, did the brakes and got the battery going in the same visit. Lifesaver.&rdquo;</p>
+          <div class="who">
+            <span class="av" aria-hidden="true">J</span>
+            <div><b>Jim Goeke</b><span>Brakes &amp; battery</span></div>
+            <span class="g">Google<br>review</span>
+          </div>
+        </article>
+        <article class="rev reveal">
+          <div class="qs" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>&ldquo;Woke up to a completely dead car and no way to get it anywhere. They came right to my home, figured it out fast, and had me back up and running in no time. Couldn&rsquo;t have been easier.&rdquo;</p>
+          <div class="who">
+            <span class="av" aria-hidden="true">F</span>
+            <div><b>Fletcher Erwin</b><span>Dead-car morning</span></div>
+            <span class="g">Google<br>review</span>
+          </div>
+        </article>
+        <article class="rev reveal">
+          <div class="qs" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>&ldquo;My work truck broke down and he came out and rescued me. Super honest, a great communicator, and he rolls up in a truck with all you need. Exactly who you want to call when you&rsquo;re stuck.&rdquo;</p>
+          <div class="who">
+            <span class="av" aria-hidden="true">J</span>
+            <div><b>John Battersby</b><span>Work-truck rescue</span></div>
+            <span class="g">Google<br>review</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE AREA -->
+  <section class="sec area" id="area">
+    <div class="wrap area-grid">
+      <div class="reveal" style="min-width:0">
+        <div class="eyebrow">Where we roll</div>
+        <h2>Based in Wesley Chapel. <span class="hl">On the way to you.</span></h2>
+        <p class="lead">We&rsquo;re a mobile operation &mdash; the shop is the truck, and it comes to your driveway. If you&rsquo;re in Wesley Chapel or the nearby communities, at home or at work, we&rsquo;ve got you.</p>
+        <ul class="towns">
+          <li class="core">Wesley Chapel</li>
+          <li>Zephyrhills</li>
+          <li>New Tampa</li>
+          <li>Land O&rsquo; Lakes</li>
+          <li>Lutz</li>
+          <li>Wiregrass</li>
+          <li>Surrounding Pasco</li>
+        </ul>
+      </div>
+      <div class="reveal">
+        <div class="area-card">
+          <div class="eyebrow">Fastest way to reach us</div>
+          <h3>Text a description of the problem</h3>
+          <p>Tell us what the car is doing and where you&rsquo;re parked. We&rsquo;ll let you know if it&rsquo;s something the truck can take care of in your driveway.</p>
+          <div class="cta" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:24px">
+            <a class="btn btn-amber btn-lg" href="sms:+18136070113">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              Text (813) 607-0113
+            </a>
+            <a class="btn btn-ghost-lite btn-lg" href="tel:+18136070113">Call instead</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section class="cta-band">
+    <div class="bg"><img src="https://images.unsplash.com/photo-1703532283343-fb6ddd4ba0ca?auto=format&fit=crop&w=1600&q=72" alt="" aria-hidden="true" loading="lazy"></div>
+    <div class="scrim"></div>
+    <div class="wrap">
+      <h2>Car won&rsquo;t cooperate? <span class="hl">Don&rsquo;t drive it to us.</span></h2>
+      <p>Let the truck come to you instead. Text a quick description of what&rsquo;s going on and get honest answers from a mobile mechanic with a 4.7 rating across 113 reviews.</p>
+      <div class="cta">
+        <a class="btn btn-amber btn-lg" href="sms:+18136070113">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          Text us what&rsquo;s wrong
+        </a>
+      </div>
+      <a class="phone" href="tel:+18136070113">(813) 607-0113</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap foot">
+    <div>
+      <a class="brand" href="#top" aria-label="OTW Mobile Auto Mechanics home">
+        <span class="mark" aria-hidden="true">
+          <svg viewBox="0 0 100 100"><path d="M14 60h50l10-13 12 3v10" fill="none" stroke="#8c2b26" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/><circle cx="34" cy="68" r="8" fill="none" stroke="#e79a2b" stroke-width="7"/><circle cx="72" cy="68" r="8" fill="none" stroke="#e79a2b" stroke-width="7"/></svg>
+        </span>
+        <span class="bn">
+          <b><i>OTW</i> Mobile Auto Mechanics</b>
+          <span>On The Way &middot; Wesley Chapel</span>
+        </span>
+      </a>
+      <p>An on-the-way mobile mechanic bringing honest, on-site auto repair to Wesley Chapel, Zephyrhills, New Tampa and the surrounding Pasco County area &mdash; brakes, batteries, alternators, diagnostics and work-truck rescues, done in your own driveway.</p>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <a class="fl big-call" href="tel:+18136070113">(813) 607-0113</a>
+      <a class="fl" href="sms:+18136070113">Text us what&rsquo;s wrong &rarr;</a>
+      <span class="fl">Wesley Chapel, FL 33544</span>
+    </div>
+    <div>
+      <h4>Service Area</h4>
+      <span class="fl">Wesley Chapel</span>
+      <span class="fl">Zephyrhills &middot; New Tampa</span>
+      <span class="fl">Land O&rsquo; Lakes &middot; Lutz</span>
+      <span class="fl">Surrounding Pasco County</span>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span class="credit">&copy; <span id="yr">2026</span> OTW Mobile Auto Mechanics &middot; Wesley Chapel, Florida</span>
+    <span class="credit">Website by <a href="https://wilsoninnovations.net" target="_blank" rel="noopener">Wilson Innovations</a></span>
+  </div>
+  <div class="wrap"><p class="disclaimer">Ratings and reviews shown are from this business&rsquo;s public Google Business Profile. Service photography is representative of the type of work performed and will be replaced with photos of your own truck and jobs once the site goes live.</p></div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  (function(){
+    var els = document.querySelectorAll('.reveal');
+    if(!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+      els.forEach(function(e){e.classList.add('in')});
+      return;
+    }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}
+      });
+    },{threshold:.12, rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(e){io.observe(e)});
+  })();
+</script>
+
+</body>
+</html>
